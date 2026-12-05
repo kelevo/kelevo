@@ -1,21 +1,18 @@
-### Hi there, I'm Patrick 👋
+### Hey, I'm Patrick (`@kelevo`) 👋
 
-**Fullstack Developer & UI/UX Designer** with 5+ years of experience building, scaling, and modernizing web, mobile, and desktop applications—from initial architecture and design to production.
+Fullstack Developer & UI/UX Designer with **5+ years of experience** crafting web, mobile, and desktop software. Experienced in greenfield architectures, legacy modernization, and **Spec-Driven Development (SDD)** with AI agents.
 
-Currently working full-time while building open-source tools and native apps in my free time.
+#### Stack
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
-#### 🛠️ Tech Stack & Tools
-
-- **Frontend:** React, Next.js, TypeScript, HTML/CSS, WordPress
-- **Backend:** Java, Spring Boot, PHP, REST APIs, SQL
-- **Mobile & Desktop:** React Native, Swift / SwiftUI, Kotlin, Tauri
-- **Design & Prototyping:** Figma, Adobe Creative Suite (Illustrator, Photoshop, After Effects)
-- **AI & Automation:** Spec-Driven Development (SDD), Gemini, Claude Code, OpenCode, n8n
-
-#### 💡 What I Focus On
-- **End-to-End Product Delivery:** Bridging the gap between UI/UX design and solid software engineering.
-- **Legacy & Greenfield Projects:** Comfortable refactoring enterprise systems or starting architectures from scratch.
-- **AI-Assisted Workflows:** Leveraging MCP servers, custom agent skills, and SDD to ship reliable code faster.
-
----
-📫 *Feel free to explore my pinned repositories below or reach out for collaboration!*
+#### Focus Areas
+- **Product Engineering:** From UI/UX wireframes in Figma/Adobe to fullstack deployment.
+- **AI Workflows:** Building with Gemini, Claude Code, OpenCode, and n8n automations.
+- **Side Projects:** Experimenting with native macOS/iOS apps and developer productivity tools.
