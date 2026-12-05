@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi there, I'm Patrick 👋
 
-<!--
-**kelevo/kelevo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Fullstack Developer & UI/UX Designer** with 5+ years of experience building, scaling, and modernizing web, mobile, and desktop applications—from initial architecture and design to production.
 
-Here are some ideas to get you started:
+Currently working full-time while building open-source tools and native apps in my free time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Tools
+
+- **Frontend:** React, Next.js, TypeScript, HTML/CSS, WordPress
+- **Backend:** Java, Spring Boot, PHP, REST APIs, SQL
+- **Mobile & Desktop:** React Native, Swift / SwiftUI, Kotlin, Tauri
+- **Design & Prototyping:** Figma, Adobe Creative Suite (Illustrator, Photoshop, After Effects)
+- **AI & Automation:** Spec-Driven Development (SDD), Gemini, Claude Code, OpenCode, n8n
+
+#### 💡 What I Focus On
+- **End-to-End Product Delivery:** Bridging the gap between UI/UX design and solid software engineering.
+- **Legacy & Greenfield Projects:** Comfortable refactoring enterprise systems or starting architectures from scratch.
+- **AI-Assisted Workflows:** Leveraging MCP servers, custom agent skills, and SDD to ship reliable code faster.
+
+---
+📫 *Feel free to explore my pinned repositories below or reach out for collaboration!*
